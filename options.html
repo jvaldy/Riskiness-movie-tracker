@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Movie Tracker - Réglages</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/movie-tracker-32.png">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="card">
+    <div class="settings-brand">
+      <img src="icons/movie-tracker-128.png" alt="" aria-hidden="true">
+      <h1>Movie Tracker</h1>
+    </div>
+    <p>URL du site</p>
+    <form data-form>
+      <input type="url" name="baseUrl" placeholder="http://127.0.0.1:8000" required>
+      <div class="actions">
+        <button type="submit">Sauver</button>
+        <button type="button" data-reset>Défaut</button>
+      </div>
+    </form>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

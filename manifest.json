@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Riskiness Movie Tracker",
+  "version": "1.0.0",
+  "description": "Popup Chrome minimaliste pour consulter et modifier le movie tracker Riskiness depuis le navigateur.",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "icons": {
+    "16": "icons/movie-tracker-16.png",
+    "32": "icons/movie-tracker-32.png",
+    "48": "icons/movie-tracker-48.png",
+    "128": "icons/movie-tracker-128.png"
+  },
+  "action": {
+    "default_title": "Movie Tracker",
+    "default_icon": {
+      "16": "icons/movie-tracker-16.png",
+      "32": "icons/movie-tracker-32.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}
